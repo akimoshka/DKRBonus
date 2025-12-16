@@ -91,6 +91,26 @@ python run_all.py --data_dir . > m9_results.txt
 
 ---
 
+## Visualization of Results
+
+The following plots illustrate the relationship between **prediction horizon (`delta`)** and **AUC**, for different historical cutoff values.
+
+### minedge = 1
+
+![M9-GAE AUC vs Delta (minedge=1)](m9_auc_minedge_1.png)
+
+For `minedge=1`, performance generally improves as `delta` increases when no cutoff is applied.
+Higher cutoff values remove informative historical edges, leading to reduced performance.
+
+### minedge = 3
+
+![M9-GAE AUC vs Delta (minedge=3)](m9_auc_minedge_3.png)
+
+For `minedge=3`, AUC values are consistently higher across all configurations.
+This indicates that predicting **stronger future edges** is an easier and more stable task for the model.
+
+---
+
 ## Key Observations
 
 * Higher **minedge** thresholds yield better AUC (cleaner positives).
@@ -116,4 +136,6 @@ A separate script (`make_table.py`) is provided to parse the logs and generate c
 Ekaterina Akimenko\
 Innopolis University\
 Data & Knowledge Representation
+
+
 
