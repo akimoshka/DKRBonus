@@ -1,5 +1,9 @@
 # Link prediction using a Graph AutoEncoder (GraphSAGE)
 
+## Full Report
+
+[Read the full report (PDF)](DKRBonusReport.pdf)
+
 This code implements **Model M9**, a **Graph AutoEncoder (GAE)** based on **GraphSAGE**, for the task of **temporal link prediction in large semantic knowledge graphs**.
 
 The implementation is adapted to the datasets released in the *Future of AI via AI* project, introduced in:
